@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Natures Platter</title>
+  </head>
+
+  <body>
+    <!-- ==================== HEADER ==================== -->
+
+    <header class="bg-[#f1eee7]">
+      <!-- Navbar -->
+      <nav
+        class="mx-[8%] pt-4 flex items-center justify-between lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center"
+      >
+        <!-- Logo -->
+        <img
+          src="./assets/nav-logo.png"
+          alt="Natures Platter Logo"
+          class="w-14 lg:w-20 h-auto object-contain"
+        />
+
+        <!-- Desktop Menu -->
+        <ul class="hidden lg:flex gap-4 items-center justify-self-center">
+          <li>
+            <a href="#Product">Product</a>
+          </li>
+
+          <li>
+            <a href="#Services">Services</a>
+          </li>
+
+          <li>
+            <a href="#Contact-us">Contact us</a>
+          </li>
+        </ul>
+
+        <!-- Desktop Icons & Buttons -->
+        <div class="hidden lg:flex gap-4 items-center justify-self-end">
+          <span>
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+
+          <span>
+            <i class="fa-solid fa-cart-shopping"></i>
+          </span>
+
+          <button
+            class="rounded border border-green-300 font-semibold px-3 py-1"
+          >
+            Login
+          </button>
+
+          <button
+            class="rounded bg-green-500 font-semibold px-3 py-1 text-white"
+          >
+            Register
+          </button>
+        </div>
+
+        <!-- Mobile Menu Icon -->
+        <button class="lg:hidden text-green-600 text-xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+
+      <!-- ==================== HERO SECTION ==================== -->
+
+      <section class="text-center py-10 md:py-14 lg:py-20">
+        <!-- Hero Text -->
+        <div class="w-full px-4 sm:w-[90%] md:w-[80%] lg:w-[40%] mx-auto">
+          <h2 class="font-bold text-3xl md:text-4xl lg:text-5xl mb-4">
+            Freshness
+
+            <span class="text-green-500"> You Can <br />Count </span>
+
+            On, Prices You’ll Love!
+          </h2>
+
+          <p>
+            Shop your daily essentials at unbeatable prices. From fresh produce
+            to pantry staples, we’ve got you covered every day!
+          </p>
+        </div>
+
+        <!-- Hero Image -->
+        <img
+          src="./assets/Hero Section 1.png"
+          alt="Hero Section image"
+          class="mx-auto w-full max-w-212.5"
+        />
+      </section>
+    </header>
+
+    <!-- ==================== SERVICES ==================== -->
+    <main>
+      <section class="mx-[8%] mt-16 lg:mt-20 mb-10" id="Services">
+        <h2 class="text-3xl md:text-4xl text-green-500 mb-10 font-semibold">
+          Services
+        </h2>
+
+        <!-- Service Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <!-- Service 1 -->
+          <div class="bg-[#F9EAC7] rounded-md p-4 text-center">
+            <img
+              src="./assets/service.png"
+              alt="24/7 Services"
+              class="mx-auto bg-white rounded-full w-30 h-30 p-2"
+            />
+
+            <h3 class="font-semibold text-2xl my-4">24/7 Services</h3>
+
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt.
+            </p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-[#F9EAC7] rounded-md p-4 text-center">
+            <img
+              src="./assets/delivery.png"
+              alt="Fast Delivery"
+              class="mx-auto bg-white rounded-full w-30 h-30 p-2"
+            />
+
+            <h3 class="font-semibold text-2xl my-4">Fast Delivery</h3>
+
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt.
+            </p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-[#F9EAC7] rounded-md p-4 text-center">
+            <img
+              src="./assets/products.png"
+              alt="Healthy Products"
+              class="mx-auto bg-white rounded-full w-30 h-30 p-4 object-cover"
+            />
+
+            <h3 class="font-semibold text-2xl my-4">Healthy Products</h3>
+
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PRODUCT SECTION ==================== -->
+      <section class="bg-[#f1eee7]">
+        <section class="mx-[8%] my-16 lg:my-20" id="Product">
+          <h2 class="text-4xl font-semibold text-green-500 mb-9">Products</h2>
+
+          <div class="grid grid-cols-12 gap-5">
+            <!-- ==================== 30% OFF CARD ==================== -->
+
+            <div
+              class="relative overflow-hidden col-span-12 lg:col-span-3 min-h-100 rounded-2xl bg-linear-to-br from-lime-500 to-lime-200 p-6"
+            >
+              <h2 class="font-semibold text-4xl lg:text-5xl">30% off</h2>
+
+              <p class="mt-2 w-[65%]">
+                Discover a world of treats, toys and essentials handpicked for
+                you.
+              </p>
+
+              <button
+                class="mt-4 rounded border border-green-300 bg-white font-semibold px-3 py-1"
+              >
+                Buy Now
+              </button>
+
+              <!-- Promo Image -->
+              <img
+                src="./assets/Mask-group.png"
+                alt="Fresh vegetables"
+                class="absolute bottom-0 right-0 w-1/2 lg:w-full object-contain"
+              />
+            </div>
+
+            <!-- ==================== PRODUCT GRID ==================== -->
+
+            <div
+              class="w-full col-span-12 lg:col-span-9 grid grid-cols-1 lg:grid-cols-3 gap-5"
+            >
+              <!-- Product 1 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/potato.png"
+                  alt="Potato"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.00</span>
+
+                  <p>Potato 1KG</p>
+
+                  <p>$30.0</p>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/tomato.png"
+                  alt="Tomato"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐5.00</span>
+
+                  <p>Tomato 1KG</p>
+
+                  <p>$40.0</p>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/onion.png"
+                  alt="Onion"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.5</span>
+
+                  <p>Onion 3KG</p>
+
+                  <p>$100.0</p>
+                </div>
+              </div>
+
+              <!-- Product 4 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/potato.png"
+                  alt="Potato"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.5</span>
+
+                  <p>Potato 2KG</p>
+
+                  <p>$39.0</p>
+                </div>
+              </div>
+
+              <!-- Product 5 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/onion.png"
+                  alt="Onion"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.5</span>
+
+                  <p>Onion 2KG</p>
+
+                  <p>$60.0</p>
+                </div>
+              </div>
+
+              <!-- Product 6 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/tomato.png"
+                  alt="Tomato"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.5</span>
+
+                  <p>Tomato 2KG</p>
+
+                  <p>$60.0</p>
+                </div>
+              </div>
+
+              <!-- Product 7 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/onion.png"
+                  alt="Onion"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.5</span>
+
+                  <p>Onion 1KG</p>
+
+                  <p>$39.0</p>
+                </div>
+              </div>
+
+              <!-- Product 8 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/tomato.png"
+                  alt="Tomato"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.5</span>
+
+                  <p>Tomato 3KG</p>
+
+                  <p>$120.0</p>
+                </div>
+              </div>
+
+              <!-- Product 9 -->
+              <div class="flex gap-4 bg-amber-100 rounded-2xl p-4">
+                <img
+                  src="./assets/onion.png"
+                  alt="Onion"
+                  class="w-20 h-20 object-contain"
+                />
+
+                <div class="space-y-3">
+                  <span>⭐4.5</span>
+
+                  <p>Onion 1KG</p>
+
+                  <p>$39.0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ==================== Offers PRODUCT SECTION ==================== -->
+      <section class="mx-[8%] my-16 lg:my-20">
+        <h2 class="text-2xl font-semibold text-green-500 mb-9">
+          Arrival & Offers
+        </h2>
+        <div class="grid grid-cols-4 gap-5">
+          <!-- Right Side Offer container -->
+
+          <div
+            class="col-span-4 md:col-span-2 bg-[#115414] rounded-2xl flex items-center justify-between"
+          >
+            <div class="space-y-3 p-5">
+              <img src="./assets/dawat-logo.png" alt="Logo" />
+              <h3
+                class="m-7 bg-green-500 rounded-2xl py-2 px-4 font-semibold text-white"
+              >
+                Cook Exotic Dishes
+              </h3>
+              <h2 class="text-3xl font-semibold text-white">UP to 20% OFF</h2>
+            </div>
+
+            <div>
+              <img src="./assets/offers-1.png" alt="Logo" />
+            </div>
+          </div>
+
+          <!-- Left Side Offer Container -->
+
+          <div
+            class="col-span-4 md:col-span-2 rounded-2xl flex items-center justify-between bg-[#102861] p-7"
+          >
+            <div class="space-y-3">
+              <img src="./assets/gate-logo.png" alt="Logo" />
+              <p
+                class="bg-green-500 rounded-2xl py-2 px-4 font-semibold text-white"
+              >
+                World’s No.1 Rice
+              </p>
+              <h2 class="text-3xl font-semibold text-white">UP to 40% OFF</h2>
+            </div>
+
+            <div>
+              <img src="./assets/offers-2.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ==================== FOOTER ==================== -->
+
+    <!-- ==================== FOOTER TOP BANNER ==================== -->
+
+    <section class="mx-[8%] relative z-10">
+      <!-- ==================== FOOTER TOP BANNER ==================== -->
+
+      <section class="mx-[8%] relative z-10">
+        <div
+          class="bg-[#f1eee7] rounded-2xl flex items-center justify-between overflow-hidden px-6 md:px-10"
+        >
+          <!-- LEFT SIDE IMAGE -->
+          <img
+            src="./assets/grocery-basket.png"
+            alt="Grocery Basket"
+            class="w-32 md:w-48 lg:w-60 object-contain"
+          />
+
+          <!-- RIGHT SIDE CONTENT -->
+          <div class="py-8 space-y-3 text-right">
+            <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold">
+              Get Freshness
+              <span class="text-green-500"> Delivered </span>
+            </h2>
+
+            <p class="text-gray-600">
+              Subscribe to get fresh offers and updates.
+            </p>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- ==================== MAIN FOOTER ==================== -->
+
+    <footer class="bg-green-700 -mt-16 pt-28" id="Contact-us">
+      <div
+        class="mx-[8%] py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10"
+      >
+        <!-- Footer Logo -->
+        <div>
+          <img
+            src="./assets/footer-logo.png"
+            alt="Natures Platter"
+            class="w-40"
+          />
+
+          <p class="text-white mt-4 font-semibold ">
+            Fresh products delivered to your doorstep.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-semibold text-xl mb-4 text-gray-800">Quick Links</h3>
+
+          <ul class="space-y-2 text-gray-600">
+            <li class="text-white" >
+              <a href="#Product"> Product </a>
+            </li>
+
+            <li class="text-white">
+              <a href="#Services"> Services </a>
+            </li>
+
+            <li class="text-white">
+              <a href="#Contact-us"> Contact Us </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div>
+          <h3 class="font-semibold text-xl mb-4 text-gray-800 ">
+            Support
+          </h3>
+
+          <ul class="space-y-2  text-white">
+            <li>Help Center</li>
+            <li>Privacy Policy</li>
+            <li>Terms & Conditions</li>
+          </ul>
+        </div>
+
+        <!-- Follow Us -->
+        <div>
+          <h3 class="font-semibold text-xl mb-4 text-gray-800">Follow Us</h3>
+
+          <div class="flex gap-4 text-xl text-white">
+            <i class="fa-brands fa-facebook"></i>
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-twitter"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div
+        class="border-t border-gray-300 mx-[8%] py-5 text-center text-gray-500"
+      >
+        <p>© 2026 Natures Platter. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
